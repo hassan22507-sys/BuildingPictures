@@ -1,0 +1,6 @@
+{
+  "name": "BuildingPictures",
+  "description": "Web form to capture PO names and building photos into a live BuildingPictures Google Sheet and generate Google Slides presentations with the images from each entry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
